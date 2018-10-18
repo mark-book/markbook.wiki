@@ -17,9 +17,9 @@ To edit a file use the source button described [here](https://github.com/solid/u
 add the following entry
 
 ```
-<#Bookmark> a solid:TypeRegistration ;
-    solid:forClass <http://www.w3.org/2002/01/bookmark#Bookmark> ;
-    solid:instance </public/bookmarks.ttl> .
+<#Bookmark> a <http://www.w3.org/ns/solid/terms#TypeRegistration> ;
+    <http://www.w3.org/ns/solid/terms#forClass> <http://www.w3.org/2002/01/bookmark#Bookmark> ;
+    <http://www.w3.org/ns/solid/terms#instance> </public/bookmarks.ttl> .
 ```
 
 Now your bookmarks will be stored in `/public/bookmarks.ttl`
