@@ -10,7 +10,7 @@ To edit a file use the source button described [here](https://github.com/solid/u
 
     open in your solid pod the file : 
 
-    /settings/publicTypeIndex.ttl
+    <URL_OF_YOUR_SOLID_POD>/settings/publicTypeIndex.ttl
 
 ## Create a type index
 
