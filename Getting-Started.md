@@ -4,6 +4,8 @@ Getting started with bookmarks, in two steps
 
 We are assuming you have registered with a solid pod.  This short guild will show you how to create a book mark file and link it to your solid identity.
 
+To edit a file use the source button described [here](https://github.com/solid/userguide#source)
+
 ## Navigate to your settings directory
 
     open in your solid pod the file : 
