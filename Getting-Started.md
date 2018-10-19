@@ -1,5 +1,7 @@
 # Getting Started
 
+* The markup below is now generated automatically, and left here as a guide only *
+
 Getting started with bookmarks, in two steps
 
 We are assuming you have registered with a solid pod.  This short guild will show you how to create a book mark file and link it to your solid identity.
