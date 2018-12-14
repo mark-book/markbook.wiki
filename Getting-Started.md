@@ -1,5 +1,14 @@
 # Getting Started
 
+# Quick start
+
+- Register with a solid pod if you have not already
+- Login to your solid pod
+- Click on *create bookmark*
+- Add a bookmark to your pod
+
+# On type indexes (Now obsolete)
+
 ## The markup below is now generated automatically, and left here as a guide only
 
 Getting started with bookmarks, in two steps
