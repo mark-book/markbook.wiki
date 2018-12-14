@@ -1,6 +1,6 @@
 # Getting Started
 
-*The markup below is now generated automatically, and left here as a guide only*
+## The markup below is now generated automatically, and left here as a guide only
 
 Getting started with bookmarks, in two steps
 
